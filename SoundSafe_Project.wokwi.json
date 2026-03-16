@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "author": "SoundSafe Team",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0 },
+    { "type": "wokwi-lcd1602", "id": "lcd1", "top": -180, "left": 160 },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -150, "left": -120 },
+    { "type": "wokwi-led", "id": "ledGreen", "top": -300, "left": 200, "color": "green" },
+    { "type": "wokwi-led", "id": "ledYellow", "top": -300, "left": 240, "color": "yellow" },
+    { "type": "wokwi-led", "id": "ledRed", "top": -300, "left": 280, "color": "red" }
+  ],
+  "connections": [
+    [ "uno:5V", "lcd1:VCC" ],
+    [ "uno:GND", "lcd1:GND" ],
+    [ "uno:7", "lcd1:RS" ],
+    [ "uno:8", "lcd1:E" ],
+    [ "uno:9", "lcd1:D4" ],
+    [ "uno:10", "lcd1:D5" ],
+    [ "uno:11", "lcd1:D6" ],
+    [ "uno:12", "lcd1:D7" ],
+    [ "pot1:VCC", "uno:5V" ],
+    [ "pot1:GND", "uno:GND" ],
+    [ "pot1:SIG", "uno:A0" ]
+  ],
+  "dependencies": {}
+}
